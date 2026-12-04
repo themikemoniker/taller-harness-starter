@@ -1,0 +1,17 @@
+{
+  "_instrucciones": "Plantilla. Una tarea por pieza o por paso. Marca 'hecha' solo cuando la verificación pase.",
+  "tareas": [
+    {
+      "id": 1,
+      "titulo": "Correr los dos agentes sin harness y anotar qué sale mal",
+      "verificacion": "Las observaciones están escritas en progreso.md",
+      "estado": "pendiente"
+    },
+    {
+      "id": 2,
+      "titulo": "<siguiente tarea>",
+      "verificacion": "<comando o evidencia>",
+      "estado": "pendiente"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+2ee0f9251722e388b2da0bd0f1250b2186cd211f8caa33818bf5b13ea5d680aa  agentes/agente-pdf-csv.mjs
+24f243fbd5132d6476f1e85273de95fb7c75568c215deca46397124359415a87  agentes/agente-suma-csv.mjs

@@ -1,0 +1,16 @@
+{
+  "name": "taller-harness-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tarea: construye un harness alrededor de dos agentes ingenuos",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "agente1": "node agentes/agente-pdf-csv.mjs",
+    "agente2": "node agentes/agente-suma-csv.mjs",
+    "eval": "node evals/todos.mjs",
+    "eval1": "node evals/eval-1.mjs",
+    "eval2": "node evals/eval-2.mjs"
+  },
+  "dependencies": { "pdf-parse": "1.1.1" }
+}
